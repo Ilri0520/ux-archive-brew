@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T06:15:23.825Z",
+  "updated": "2026-12-10T10:03:24.687Z",
   "ux": {
     "feature": {
-      "tag": "머리기사 · 전자신문 · 5일 전",
+      "tag": "머리기사 · 전자신문 · 6일 전",
       "h4": "2027년 기업이 놓쳐서는 안될 UX·UI 인사이트, 'AI 동료와 함께 일하는 UX·UI' 세미나 21일 개최",
       "paras": [
-        "<p><strong class=\"num\">전자신문</strong>가 <strong class=\"num\">5일 전</strong> 보도한 '2027년 기업이 놓쳐서는 안될 UX·UI 인사이트, 'AI 동료와 함께 일하는 UX·UI' 세미나 21일 개최' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">2027년</strong>이다.</p>",
+        "<p><strong class=\"num\">전자신문</strong>가 <strong class=\"num\">6일 전</strong> 보도한 '2027년 기업이 놓쳐서는 안될 UX·UI 인사이트, 'AI 동료와 함께 일하는 UX·UI' 세미나 21일 개최' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">2027년</strong>이다.</p>",
         "<p class=\"insight\">UX·디자인 트렌드는 화면 미학보다 조직 협업 방식과 검증 루프 설계로 읽히는 경우가 많다.</p>"
       ],
       "src": [
@@ -17,10 +17,10 @@
     },
     "items": [
       {
-        "tag": "성대신문 · 2일 전",
+        "tag": "성대신문 · 3일 전",
         "h4": "구독은 쉽고 해지는 어렵게, 화면 속 다크패턴",
         "paras": [
-          "<p><strong class=\"num\">성대신문</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '구독은 쉽고 해지는 어렵게, 화면 속 다크패턴' 소식이다. UX·디자인 분야에서 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">성대신문</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '구독은 쉽고 해지는 어렵게, 화면 속 다크패턴' 소식이다. UX·디자인 분야에서 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">UX·디자인 트렌드는 화면 미학보다 조직 협업 방식과 검증 루프 설계로 읽히는 경우가 많다.</p>"
         ],
         "src": [
@@ -31,30 +31,30 @@
         ]
       },
       {
-        "tag": "브런치 · 오늘",
-        "h4": "디자인 시스템, 이제 AI가 먼저 읽어요",
+        "tag": "Daum · 3일 전",
+        "h4": "[인터뷰] 나세훈 앳홈 이사 \"카피는 못 따라올 디자인 열정\"",
         "paras": [
-          "<p><strong class=\"num\">브런치</strong>가 <strong class=\"num\">오늘</strong> 보도한 '디자인 시스템, 이제 AI가 먼저 읽어요' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">Daum</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '[인터뷰] 나세훈 앳홈 이사 \"카피는 못 따라올 디자인 열정\"' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">디자인 조직과 프로세스 성숙도가 제품 경험의 상한과 출시 속도를 동시에 좌우한다.</p>"
         ],
         "src": [
           {
             "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BNlB3Q3JKdkFOZ20tWWF3RE4xMFFwV3FnRHpPOExrenJaSWJYVHplZzhTcTZZTnFpYkdVUTY5U3JVcFpVZk5nTXJjOUZuUzRD?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13NENnOTQ5cjB1amFWb3BxWUJPWG1pQW5pMDN6SGF6R0tSZXVfRHl0b1cyMDFqdTNxYmVOejhETVBDNjRoZ1NvSmJmUQ?oc=5"
           }
         ]
       },
       {
-        "tag": "디지털 인사이트 DIGITAL iNSIGHT · 어제",
-        "h4": "“이젠 글씨도 경쟁력” 요즘 지자체들이 무료 전용서체 만드는 이유",
+        "tag": "브런치 · 어제",
+        "h4": "닐슨 노먼 그룹은 왜 UX에서 사용자를 빼자고 할까?",
         "paras": [
-          "<p><strong class=\"num\">디지털 인사이트 DIGITAL iNSIGHT</strong>가 <strong class=\"num\">어제</strong> 보도한 '“이젠 글씨도 경쟁력” 요즘 지자체들이 무료 전용서체 만드는 이유' 소식이다. UX·디자인 분야에서 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">브런치</strong>가 <strong class=\"num\">어제</strong> 보도한 '닐슨 노먼 그룹은 왜 UX에서 사용자를 빼자고 할까?' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">UX·디자인 트렌드는 화면 미학보다 조직 협업 방식과 검증 루프 설계로 읽히는 경우가 많다.</p>"
         ],
         "src": [
           {
             "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPN1NSVEJTcjZkenYzVUtqdnRyQ2szYUdDU0g3LVg1cjRZTWRqbjloWlZvcm9Id1RxYVdxWF9TN25aZzROdkJZajZRcFpFOG56OTFzcngyYjU2QnFMdTFuQURyM1lhdXl1akhNU1hUSDdWZllmNS1CVHlka3ZJNmUzZzFjVUZ6V1hEU2RhMlhfS2FybmxTRkJrdW5sYldzcC1RaTMzTEEwLVlPU1FwYjhrSW9BR3B5OE9CV1FrbDZvQ2I0U29kQ05vMUJQNWllNDMtNzdLb0ZLSVloZW8yZnB1c3Zqd0xHbEtlOHVtSUZmMWpDTkxqT0JiWVlkaW1GdlJSdmJHWThDQl9YVE9XWkhmLWdSMk92Y1FteW1fMG5BY0huWmJC?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VX1lDWTg5T2gzMXBIdUpSVXp1WEhtN1lWQnVfdEp4WkVZLUhEbXBjcV96UnZObXRJeUlxRVZTUDNCX3NJT09TRjBKcVdPQQ?oc=5"
           }
         ]
       }
@@ -62,10 +62,10 @@
   },
   "health": {
     "feature": {
-      "tag": "머리기사 · 메디칼업저버 · 어제",
+      "tag": "머리기사 · 메디칼업저버 · 3일 전",
       "h4": "동아ST, 의료 AI 솔루션 시장 공략···디지털 헬스케어 사업 확대",
       "paras": [
-        "<p><strong class=\"num\">메디칼업저버</strong>가 <strong class=\"num\">어제</strong> 보도한 '동아ST, 의료 AI 솔루션 시장 공략···디지털 헬스케어 사업 확대' 소식이다. AI 헬스케어 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+        "<p><strong class=\"num\">메디칼업저버</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '동아ST, 의료 AI 솔루션 시장 공략···디지털 헬스케어 사업 확대' 소식이다. AI 헬스케어 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
         "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
       ],
       "src": [
@@ -77,10 +77,10 @@
     },
     "items": [
       {
-        "tag": "병원신문 · 오늘",
+        "tag": "병원신문 · 2일 전",
         "h4": "의료정보학회, 의료AI·디지털헬스 스타트업 투자 연계 지원",
         "paras": [
-          "<p><strong class=\"num\">병원신문</strong>가 <strong class=\"num\">오늘</strong> 보도한 '의료정보학회, 의료AI·디지털헬스 스타트업 투자 연계 지원' 소식이다. AI 헬스케어 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">병원신문</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '의료정보학회, 의료AI·디지털헬스 스타트업 투자 연계 지원' 소식이다. AI 헬스케어 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
         ],
         "src": [
@@ -91,10 +91,10 @@
         ]
       },
       {
-        "tag": "의학신문 · 어제",
+        "tag": "의학신문 · 3일 전",
         "h4": "동아ST, 도우 AI 솔루션 독점판매…디지털 헬스케어 확장",
         "paras": [
-          "<p><strong class=\"num\">의학신문</strong>가 <strong class=\"num\">어제</strong> 보도한 '동아ST, 도우 AI 솔루션 독점판매…디지털 헬스케어 확장' 소식이다. AI 헬스케어 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">의학신문</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '동아ST, 도우 AI 솔루션 독점판매…디지털 헬스케어 확장' 소식이다. AI 헬스케어 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
         ],
         "src": [
@@ -105,10 +105,10 @@
         ]
       },
       {
-        "tag": "약사공론 · 어제",
+        "tag": "약사공론 · 3일 전",
         "h4": "논란 이어진 '디지털헬스케어법' 공청회 거친 다음 다시 다룬다",
         "paras": [
-          "<p><strong class=\"num\">약사공론</strong>가 <strong class=\"num\">어제</strong> 보도한 '논란 이어진 '디지털헬스케어법' 공청회 거친 다음 다시 다룬다' 소식이다. AI 헬스케어 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">약사공론</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '논란 이어진 '디지털헬스케어법' 공청회 거친 다음 다시 다룬다' 소식이다. AI 헬스케어 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">규제 논의는 출시 일정보다 변경관리·추적 가능성·책임 소재를 먼저 묻는 방향으로 이동하고 있다.</p>"
         ],
         "src": [
@@ -122,10 +122,10 @@
   },
   "samd": {
     "feature": {
-      "tag": "머리기사 · 의협신문 · 2일 전",
+      "tag": "머리기사 · 의협신문 · 3일 전",
       "h4": "\"240일 허가·심사 '1호', 내년 상반기 첫 선...속도 변화 체감할 것\"",
       "paras": [
-        "<p><strong class=\"num\">의협신문</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '\"240일 허가·심사 '1호', 내년 상반기 첫 선...속도 변화 체감할 것\"' 소식이다. SaMD 규제 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
+        "<p><strong class=\"num\">의협신문</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '\"240일 허가·심사 '1호', 내년 상반기 첫 선...속도 변화 체감할 것\"' 소식이다. SaMD 규제 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
         "<p class=\"insight\">규제 논의는 출시 일정보다 변경관리·추적 가능성·책임 소재를 먼저 묻는 방향으로 이동하고 있다.</p>"
       ],
       "src": [
@@ -137,10 +137,10 @@
     },
     "items": [
       {
-        "tag": "바이오북미디어 · 오늘",
+        "tag": "바이오북미디어 · 어제",
         "h4": "식약처, RWE 심사 기준 구체화…의료기기 상용화 장벽 낮춘다",
         "paras": [
-          "<p><strong class=\"num\">바이오북미디어</strong>가 <strong class=\"num\">오늘</strong> 보도한 '식약처, RWE 심사 기준 구체화…의료기기 상용화 장벽 낮춘다' 소식이다. SaMD 규제 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">바이오북미디어</strong>가 <strong class=\"num\">어제</strong> 보도한 '식약처, RWE 심사 기준 구체화…의료기기 상용화 장벽 낮춘다' 소식이다. SaMD 규제 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">규제 논의는 출시 일정보다 변경관리·추적 가능성·책임 소재를 먼저 묻는 방향으로 이동하고 있다.</p>"
         ],
         "src": [
@@ -151,10 +151,10 @@
         ]
       },
       {
-        "tag": "의학신문 · 2일 전",
+        "tag": "의학신문 · 3일 전",
         "h4": "\"새해 디지털 융합 의약품 허가심사체계 마련\"",
         "paras": [
-          "<p><strong class=\"num\">의학신문</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '\"새해 디지털 융합 의약품 허가심사체계 마련\"' 소식이다. SaMD 규제 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">의학신문</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '\"새해 디지털 융합 의약품 허가심사체계 마련\"' 소식이다. SaMD 규제 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">규제 논의는 출시 일정보다 변경관리·추적 가능성·책임 소재를 먼저 묻는 방향으로 이동하고 있다.</p>"
         ],
         "src": [
@@ -165,10 +165,10 @@
         ]
       },
       {
-        "tag": "에이블뉴스 · 4일 전",
+        "tag": "에이블뉴스 · 6일 전",
         "h4": "소비자용 무선 이어폰의 의료기기화, 새로운 청각 보조 기술의 시대 열다",
         "paras": [
-          "<p><strong class=\"num\">에이블뉴스</strong>가 <strong class=\"num\">4일 전</strong> 보도한 '소비자용 무선 이어폰의 의료기기화, 새로운 청각 보조 기술의 시대 열다' 소식이다. SaMD 규제 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">에이블뉴스</strong>가 <strong class=\"num\">6일 전</strong> 보도한 '소비자용 무선 이어폰의 의료기기화, 새로운 청각 보조 기술의 시대 열다' 소식이다. SaMD 규제 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
         ],
         "src": [
@@ -182,53 +182,53 @@
   },
   "it": {
     "feature": {
-      "tag": "머리기사 · 인공지능신문 · 어제",
-      "h4": "글로벌 AI 서버 교역액 104% 급증, 반도체도 59% 증가…인공지능이 세계무역 성장 견인",
+      "tag": "머리기사 · 조선일보 · 오늘",
+      "h4": "AI 인프라 ‘정점론’ 흔든 브로드컴…AI 반도체 매출 3배, 삼성·SK도 강세",
       "paras": [
-        "<p><strong class=\"num\">인공지능신문</strong>가 <strong class=\"num\">어제</strong> 보도한 '글로벌 AI 서버 교역액 104% 급증, 반도체도 59% 증가…인공지능이 세계무역 성장 견인' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">104%</strong> · <strong class=\"num\">59%</strong>이다.</p>",
+        "<p><strong class=\"num\">조선일보</strong>가 <strong class=\"num\">오늘</strong> 보도한 'AI 인프라 ‘정점론’ 흔든 브로드컴…AI 반도체 매출 3배, 삼성·SK도 강세' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">3배</strong>이다.</p>",
         "<p class=\"insight\">AI 관련 보도는 성능 수치만큼 배포 통제·검증 루프·현장 워크플로 적합성이 승패를 가른다.</p>"
       ],
       "src": [
         {
           "t": "원문 보기",
-          "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtYmctZFdfakh5TmU5ZHBQUU93aTRrLUk2ZlZoSG9wbS1YYW5qV0kyTU1yMmlwZ25QWnV3eWJsTnB0X0oyN18tODNrWVU1dDg4bnNzX0xBYXU0OV9xZnR3LWMtM1puVEU?oc=5"
+          "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS191ekg2dWJxWDNiMmJ2ZkEzOTFuQjMtSnNQOFZ1Z0R3NDY2TzkzaDQ1Q3Z2Yk8yckx0d1pKbmwzMERFbWoyMG1icThySE9EZ1JkYlJXb05Eam5QekQxeGZYVk1nXy1WQlBsRnBKM0w1aVg2SGdDejNvMnpKdTNGREtiVQ?oc=5"
         }
       ]
     },
     "items": [
       {
-        "tag": "에너지경제신문 · 오늘",
-        "h4": "AI·반도체 호황에도 “돈 쓸 여력 없고 20대 일자리 부진”",
+        "tag": "인공지능신문 · 4일 전",
+        "h4": "대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입",
         "paras": [
-          "<p><strong class=\"num\">에너지경제신문</strong>가 <strong class=\"num\">오늘</strong> 보도한 'AI·반도체 호황에도 “돈 쓸 여력 없고 20대 일자리 부진”' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">인공지능신문</strong>가 <strong class=\"num\">4일 전</strong> 보도한 '대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">200억원</strong>이다.</p>",
           "<p class=\"insight\">AI 관련 보도는 성능 수치만큼 배포 통제·검증 루프·현장 워크플로 적합성이 승패를 가른다.</p>"
         ],
         "src": [
           {
             "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GRlcxeWoyd0JfZnFVOHlzY0x5OWdqWGZST1d4czB4YU9rcFlMTlI5azdvZl9wUEctTy1RODZzZXZKMExvYTZoTURlelZ2b19xUThIZGY5bzZXb2M?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OTjNxTTlrR3pKN3VpT09KSUxwX2diamR6MlNVV1RjaC1GV3U3bE82ZlRCMWJVY1g1UmdLRG8tTEp3c1VGNmhHZWFsWVg4ZHRhZFpGN0ZkQUM1WUtSSHZGYlFLODlXREE?oc=5"
           }
         ]
       },
       {
-        "tag": "연합뉴스 · 오늘",
-        "h4": "AI 열풍 때문에…글로벌 완성차 '반도체 대란' 재발 우려",
+        "tag": "연합뉴스 · 어제",
+        "h4": "씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"",
         "paras": [
-          "<p><strong class=\"num\">연합뉴스</strong>가 <strong class=\"num\">오늘</strong> 보도한 'AI 열풍 때문에…글로벌 완성차 '반도체 대란' 재발 우려' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">연합뉴스</strong>가 <strong class=\"num\">어제</strong> 보도한 '씨티 \"내년 코스피 7,500…AI 반도체 성장세 지속\"' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">AI 관련 보도는 성능 수치만큼 배포 통제·검증 루프·현장 워크플로 적합성이 승패를 가른다.</p>"
         ],
         "src": [
           {
             "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4UmNDQS1MVWZhS09Zbk9hVjBnajFUTml2eHpnY3AwMHNfSUhWaDlkLWlUYm9FU0RkbXNPMThPV0p6ZFpsWnd3UXV5LXNXOXpzdkZqWUtvSzY2anPSAWBBVV95cUxOeTd5UkN0SjZrekJHLTQwSV9UNmktY2NBSW01SHRqWVhlXzJGSWw3ejI2aFhCSGhDOVhtQlJIRTNZcEdSZ25TWWpQc3BlOGk5clp4c1lCcU1YNXU5ZGs1eVA?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VN215SWdwQ3E2dXNlSTBHR3FNalpaSFVfVDFyVGFoNVd3eHYwOEZxWjYyVWgwNlJPX20xNDV5R3FvZF9sWG5pUWVjamF0ejBYcTdTZkFsMzJXc3PSAWBBVV95cUxPN0Q1WTk3VEN0T3ZmTGpSU1hrM2d5eVg3QnFnZVUwU1VJR0xQTTd0U0JRZmE3LXdKRUozb0N2M3plTmhzN09kbUhvbmgxOXBrN0JKNElCV2FROGJoVGZvVWs?oc=5"
           }
         ]
       },
       {
-        "tag": "머니투데이 · 오늘",
+        "tag": "머니투데이 · 2일 전",
         "h4": "빅테크도 'HBM 큰손'… 삼전닉스 미소",
         "paras": [
-          "<p><strong class=\"num\">머니투데이</strong>가 <strong class=\"num\">오늘</strong> 보도한 '빅테크도 'HBM 큰손'… 삼전닉스 미소' 소식이다. IT 산업 분야에서 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">머니투데이</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '빅테크도 'HBM 큰손'… 삼전닉스 미소' 소식이다. IT 산업 분야에서 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">IT·AI 산업은 모델 성능 경쟁과 동시에 인프라·안보·공급망 제약이 출시 전략을 규율한다.</p>"
         ],
         "src": [
