@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T01:05:12.439Z",
+  "updated": "2026-12-28T01:47:40.058Z",
   "ux": {
     "feature": {
-      "tag": "머리기사 · www.mobiinside.co.kr · 4일 전",
+      "tag": "머리기사 · www.mobiinside.co.kr · 5일 전",
       "h4": "[인공지능 시대의 디자인] ChatGPT Businesses와 비즈니스 UX",
       "paras": [
-        "<p><strong class=\"num\">www.mobiinside.co.kr</strong>가 <strong class=\"num\">4일 전</strong> 보도한 '[인공지능 시대의 디자인] ChatGPT Businesses와 비즈니스 UX' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
+        "<p><strong class=\"num\">www.mobiinside.co.kr</strong>가 <strong class=\"num\">5일 전</strong> 보도한 '[인공지능 시대의 디자인] ChatGPT Businesses와 비즈니스 UX' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
         "<p class=\"insight\">AI 관련 보도는 성능 수치만큼 배포 통제·검증 루프·현장 워크플로 적합성이 승패를 가른다.</p>"
       ],
       "src": [
@@ -17,10 +17,10 @@
     },
     "items": [
       {
-        "tag": "디지털 인사이트 DIGITAL iNSIGHT · 3일 전",
+        "tag": "디지털 인사이트 DIGITAL iNSIGHT · 4일 전",
         "h4": "AI 에이전트 대중화, UI·UX 디자이너는 무엇을 해야 할까?",
         "paras": [
-          "<p><strong class=\"num\">디지털 인사이트 DIGITAL iNSIGHT</strong>가 <strong class=\"num\">3일 전</strong> 보도한 'AI 에이전트 대중화, UI·UX 디자이너는 무엇을 해야 할까?' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">디지털 인사이트 DIGITAL iNSIGHT</strong>가 <strong class=\"num\">4일 전</strong> 보도한 'AI 에이전트 대중화, UI·UX 디자이너는 무엇을 해야 할까?' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">UX·디자인 트렌드는 화면 미학보다 조직 협업 방식과 검증 루프 설계로 읽히는 경우가 많다.</p>"
         ],
         "src": [
@@ -31,10 +31,24 @@
         ]
       },
       {
-        "tag": "디자인플러스 · 4일 전",
+        "tag": "브런치 · 어제",
+        "h4": "2027 UX Trend (3탄)",
+        "paras": [
+          "<p><strong class=\"num\">브런치</strong>가 <strong class=\"num\">어제</strong> 보도한 '2027 UX Trend (3탄)' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p class=\"insight\">UX·디자인 트렌드는 화면 미학보다 조직 협업 방식과 검증 루프 설계로 읽히는 경우가 많다.</p>"
+        ],
+        "src": [
+          {
+            "t": "원문 보기",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KYzdiWGYzSVNFdzJGTWZrYWxza2lMeXFMU0Z0R0xuSlVub09DanRhNVo2RVd5WV90Z3VKY1VWMFBIaFdnZkVIVkVvanQ1VGFN?oc=5"
+          }
+        ]
+      },
+      {
+        "tag": "디자인플러스 · 5일 전",
         "h4": "디자인과 기술의 융합으로 미래 산업을 키우다",
         "paras": [
-          "<p><strong class=\"num\">디자인플러스</strong>가 <strong class=\"num\">4일 전</strong> 보도한 '디자인과 기술의 융합으로 미래 산업을 키우다' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">디자인플러스</strong>가 <strong class=\"num\">5일 전</strong> 보도한 '디자인과 기술의 융합으로 미래 산업을 키우다' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">디자인 조직과 프로세스 성숙도가 제품 경험의 상한과 출시 속도를 동시에 좌우한다.</p>"
         ],
         "src": [
@@ -43,44 +57,30 @@
             "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0Z1pEV0tiTFdZZzluTHBobUNUODFCdkxEYXdGdi1keFk1eUkwcXltRTJOek42TzRHSVZTZTVsYlRZVFNPV01DdU5SdHc?oc=5"
           }
         ]
-      },
-      {
-        "tag": "씨네21 · 5일 전",
-        "h4": "[국민대학교 조형대학 AI디자인학과] AI 시대, 디자이너의 새로운 역할을 모색하다",
-        "paras": [
-          "<p><strong class=\"num\">씨네21</strong>가 <strong class=\"num\">5일 전</strong> 보도한 '[국민대학교 조형대학 AI디자인학과] AI 시대, 디자이너의 새로운 역할을 모색하다' 소식이다. UX·디자인 업계에서 설계·조직·프로세스 이슈가 겹치며 업계 관심이 모이고 있다.</p>",
-          "<p class=\"insight\">디자인 조직과 프로세스 성숙도가 제품 경험의 상한과 출시 속도를 동시에 좌우한다.</p>"
-        ],
-        "src": [
-          {
-            "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WUU9QLUNOcjR0MmpWVG1PSFdqN3NZYWRCcklMU2xScWgxcDNmOHpFR3pibVdSM01mSDNxSzdjUldnVFdtRWt1MlRuRWJBOVFsZ0ZXcGVn?oc=5"
-          }
-        ]
       }
     ]
   },
   "health": {
     "feature": {
-      "tag": "머리기사 · 간호사신문 · 2일 전",
-      "h4": "병협, 디지털헬스케어 리더십 아카데미 개설",
+      "tag": "머리기사 · 데일리팜 · 3일 전",
+      "h4": "병원협회, 디지털헬스케어 리더십 아카데미 과정 개설",
       "paras": [
-        "<p><strong class=\"num\">간호사신문</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '병협, 디지털헬스케어 리더십 아카데미 개설' 소식이다. AI 헬스케어 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다.</p>",
+        "<p><strong class=\"num\">데일리팜</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '병원협회, 디지털헬스케어 리더십 아카데미 과정 개설' 소식이다. AI 헬스케어 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다.</p>",
         "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
       ],
       "src": [
         {
           "t": "원문 보기",
-          "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OYkVQQzhlQWF4bXpFZ0tvTGNGYTBhalB0aXZaMGV6dU1weUNDZ1VwWEZhNGk4WDFXSEQyYkdNeTRMMnktbkVrYnAyZVB5UGRoX29xVlRvLS04VEMyRkE3MEtqRm83NFoyOVZ4Mjl3?oc=5"
+          "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SQUwtNmJvaE5qb1d6bXRCV0kzRmxKcENfQ2pFbW8tQ1BKNmVyVmw3c3hfTG9JWXpXR3NVajJyN0FpaUFhdlp6bkdFQXdubXpKQzk2TGtB?oc=5"
         }
       ]
     },
     "items": [
       {
-        "tag": "메디포뉴스 · 2일 전",
+        "tag": "메디포뉴스 · 3일 전",
         "h4": "병협, 2027년 디지털헬스케어 리더십 아카데미 30명 모집",
         "paras": [
-          "<p><strong class=\"num\">메디포뉴스</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '병협, 2027년 디지털헬스케어 리더십 아카데미 30명 모집' 소식이다. AI 헬스케어 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">2027년</strong> · <strong class=\"num\">30명</strong>이다.</p>",
+          "<p><strong class=\"num\">메디포뉴스</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '병협, 2027년 디지털헬스케어 리더십 아카데미 30명 모집' 소식이다. AI 헬스케어 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">2027년</strong> · <strong class=\"num\">30명</strong>이다.</p>",
           "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
         ],
         "src": [
@@ -91,10 +91,10 @@
         ]
       },
       {
-        "tag": "메디칼업저버 · 2일 전",
+        "tag": "메디칼업저버 · 3일 전",
         "h4": "병협 2027년 디지털헬스케어 리더십 아카데미 개설",
         "paras": [
-          "<p><strong class=\"num\">메디칼업저버</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '병협 2027년 디지털헬스케어 리더십 아카데미 개설' 소식이다. AI 헬스케어 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">2027년</strong>이다.</p>",
+          "<p><strong class=\"num\">메디칼업저버</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '병협 2027년 디지털헬스케어 리더십 아카데미 개설' 소식이다. AI 헬스케어 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">2027년</strong>이다.</p>",
           "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
         ],
         "src": [
@@ -105,16 +105,16 @@
         ]
       },
       {
-        "tag": "데일리팜 · 2일 전",
-        "h4": "병원협회, 디지털헬스케어 리더십 아카데미 과정 개설",
+        "tag": ":: 위즈경제 :: · 3일 전",
+        "h4": "서영석 의원, 디지털 헬스케어법 공청회 개최…\"보건의료 데이터 활용 법적 기반 마련해야\"",
         "paras": [
-          "<p><strong class=\"num\">데일리팜</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '병원협회, 디지털헬스케어 리더십 아카데미 과정 개설' 소식이다. AI 헬스케어 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다.</p>",
-          "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
+          "<p><strong class=\"num\">:: 위즈경제 ::</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '서영석 의원, 디지털 헬스케어법 공청회 개최…\"보건의료 데이터 활용 법적 기반 마련해야\"' 소식이다. AI 헬스케어 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
+          "<p class=\"insight\">규제 논의는 출시 일정보다 변경관리·추적 가능성·책임 소재를 먼저 묻는 방향으로 이동하고 있다.</p>"
         ],
         "src": [
           {
             "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SQUwtNmJvaE5qb1d6bXRCV0kzRmxKcENfQ2pFbW8tQ1BKNmVyVmw3c3hfTG9JWXpXR3NVajJyN0FpaUFhdlp6bkdFQXdubXpKQzk2TGtB?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VeXF5eTBva2xjZWo1TFE5dFR0NDVLTUVGTmpBYVYtNlVFS3pOVVBFRHJEVEh1QlE0RENHaGhzbUZDNkU0b05YNVFUclNnRWRpYkRlMw?oc=5"
           }
         ]
       }
@@ -122,10 +122,10 @@
   },
   "samd": {
     "feature": {
-      "tag": "머리기사 · 약사공론 · 2일 전",
+      "tag": "머리기사 · 약사공론 · 3일 전",
       "h4": "AI 의료기기 GMP 심사, 절차 마련으론 부족…'이행 기록'이 관건",
       "paras": [
-        "<p><strong class=\"num\">약사공론</strong>가 <strong class=\"num\">2일 전</strong> 보도한 'AI 의료기기 GMP 심사, 절차 마련으론 부족…'이행 기록'이 관건' 소식이다. SaMD 규제 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+        "<p><strong class=\"num\">약사공론</strong>가 <strong class=\"num\">3일 전</strong> 보도한 'AI 의료기기 GMP 심사, 절차 마련으론 부족…'이행 기록'이 관건' 소식이다. SaMD 규제 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
         "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
       ],
       "src": [
@@ -137,24 +137,24 @@
     },
     "items": [
       {
-        "tag": "메디칼업저버 · 6일 전",
-        "h4": "건강관리 넘어 진료까지…의료기기 시장 넘보는 오우라",
+        "tag": "메디포뉴스 · 오늘",
+        "h4": "[데스크 칼럼] 의료 AI의 업데이트, 진료실에 변경 이력을 남기자",
         "paras": [
-          "<p><strong class=\"num\">메디칼업저버</strong>가 <strong class=\"num\">6일 전</strong> 보도한 '건강관리 넘어 진료까지…의료기기 시장 넘보는 오우라' 소식이다. SaMD 규제 영역에서 임상·데이터·규제 논의가 동시에 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">메디포뉴스</strong>가 <strong class=\"num\">오늘</strong> 보도한 '[데스크 칼럼] 의료 AI의 업데이트, 진료실에 변경 이력을 남기자' 소식이다. SaMD 규제 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
         ],
         "src": [
           {
             "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vRmJaajdnMHBTMUttQkMzVE9Ca0RZTkktZDgxVVRtLWFhNnN4V2NyNFdsR1VrR3ZwaERtaklZTUtPa0lXbGlhaGxBb1BoeGhKSy1QX3NGLTRwaUZiU3QyZ09YcDVick5aTzVB?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tUlZWck9hc3k2NGNNZGlpalgzTkFmRGlOZGNJajRLSU5rak5xLTRac2NaaGFmZ1lSaTB0eEVxejBOWTJiVTZILWFxcGEycHI0THNBQ3VFTm5GQ3U2eDh3QTFJc04?oc=5"
           }
         ]
       },
       {
-        "tag": "프레시안 · 3일 전",
+        "tag": "프레시안 · 4일 전",
         "h4": "AI 의료기기 도입, 속도만 올리면 될까?",
         "paras": [
-          "<p><strong class=\"num\">프레시안</strong>가 <strong class=\"num\">3일 전</strong> 보도한 'AI 의료기기 도입, 속도만 올리면 될까?' 소식이다. SaMD 규제 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">프레시안</strong>가 <strong class=\"num\">4일 전</strong> 보도한 'AI 의료기기 도입, 속도만 올리면 될까?' 소식이다. SaMD 규제 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">헬스케어 디지털화는 기술 가능성보다 임상 유효성·데이터 거버넌스·책임 체계가 병목이 된다.</p>"
         ],
         "src": [
@@ -165,10 +165,10 @@
         ]
       },
       {
-        "tag": "브런치 · 오늘",
+        "tag": "브런치 · 어제",
         "h4": "의사가 AI 앱을 만들 때 꼭 지켜야 할 선",
         "paras": [
-          "<p><strong class=\"num\">브런치</strong>가 <strong class=\"num\">오늘</strong> 보도한 '의사가 AI 앱을 만들 때 꼭 지켜야 할 선' 소식이다. SaMD 규제 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">브런치</strong>가 <strong class=\"num\">어제</strong> 보도한 '의사가 AI 앱을 만들 때 꼭 지켜야 할 선' 소식이다. SaMD 규제 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">SaMD·디지털 의료기기 이슈는 허가 이후 변경관리와 전주기 거버넌스로 무게중심이 옮겨간다.</p>"
         ],
         "src": [
@@ -182,39 +182,25 @@
   },
   "it": {
     "feature": {
-      "tag": "머리기사 · DongA Science · 2일 전",
+      "tag": "머리기사 · DongA Science · 3일 전",
       "h4": "뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다",
       "paras": [
-        "<p><strong class=\"num\">DongA Science</strong>가 <strong class=\"num\">2일 전</strong> 보도한 '뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+        "<p><strong class=\"num\">DongA Science</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
         "<p class=\"insight\">AI 관련 보도는 성능 수치만큼 배포 통제·검증 루프·현장 워크플로 적합성이 승패를 가른다.</p>"
       ],
       "src": [
         {
           "t": "원문 보기",
-          "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PWl9PRnpBOEczT0s1Q0tZSW1HSDJuVXRLc1J4Vmd2MzFQSExDamJYTnNXZVBTWHU0YU12YU80Q3VLcEFmV0F2ZS1jeEc3bFU?oc=5"
+          "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KaGFHQ1ZDZG0zSzhHRXR1MUxOUkVBNXd0dFVNZWRiRmViOHhkelBrc28zNTFXc2NfRG95MFFlQUNJTUQxOFhHQ0Vnc1AtVF9T?oc=5"
         }
       ]
     },
     "items": [
       {
-        "tag": "전자신문 · 4일 전",
-        "h4": "[2027년 경제정책방향]'AI 인프라'로 성장 견인…반도체·피지컬AI·데이터센터 투자 속도전",
-        "paras": [
-          "<p><strong class=\"num\">전자신문</strong>가 <strong class=\"num\">4일 전</strong> 보도한 '[2027년 경제정책방향]'AI 인프라'로 성장 견인…반도체·피지컬AI·데이터센터 투자 속도전' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">2027년</strong>이다.</p>",
-          "<p class=\"insight\">AI 관련 보도는 성능 수치만큼 배포 통제·검증 루프·현장 워크플로 적합성이 승패를 가른다.</p>"
-        ],
-        "src": [
-          {
-            "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0RndNM1RCMUdYNThMOHFMblpVeHFBSG5FeUExS0ZMUXBiYld2dWtIV2V3RWw5RFFWQXZ2MzBURGd4bmNfRUw3aXpHWFIydw?oc=5"
-          }
-        ]
-      },
-      {
-        "tag": "인공지능신문 · 2일 전",
+        "tag": "인공지능신문 · 3일 전",
         "h4": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대",
         "paras": [
-          "<p><strong class=\"num\">인공지능신문</strong>가 <strong class=\"num\">2일 전</strong> 보도한 'SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">4000억원</strong>이다.</p>",
+          "<p><strong class=\"num\">인공지능신문</strong>가 <strong class=\"num\">3일 전</strong> 보도한 'SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다. 보도에 등장하는 핵심 수치는 <strong class=\"num\">4000억원</strong>이다.</p>",
           "<p class=\"insight\">AI 관련 보도는 성능 수치만큼 배포 통제·검증 루프·현장 워크플로 적합성이 승패를 가른다.</p>"
         ],
         "src": [
@@ -225,16 +211,30 @@
         ]
       },
       {
-        "tag": "강릉뉴스 · 어제",
-        "h4": "[주간 AI 브리핑] 미·중 AI 반도체 패권 경쟁 격화…인공지능, 이제 산업 현장으로",
+        "tag": "한국일보 · 3일 전",
+        "h4": "국민 절반이 생성형 AI 쓰는 중국… 첫 '인공지능법' 나온다",
         "paras": [
-          "<p><strong class=\"num\">강릉뉴스</strong>가 <strong class=\"num\">어제</strong> 보도한 '[주간 AI 브리핑] 미·중 AI 반도체 패권 경쟁 격화…인공지능, 이제 산업 현장으로' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
+          "<p><strong class=\"num\">한국일보</strong>가 <strong class=\"num\">3일 전</strong> 보도한 '국민 절반이 생성형 AI 쓰는 중국… 첫 '인공지능법' 나온다' 소식이다. IT 산업 영역에서 규제 프레임과 산업 대응이 맞물리며 업계 관심이 모이고 있다.</p>",
+          "<p class=\"insight\">규제 논의는 출시 일정보다 변경관리·추적 가능성·책임 소재를 먼저 묻는 방향으로 이동하고 있다.</p>"
+        ],
+        "src": [
+          {
+            "t": "원문 보기",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWl9ncUhMSV9rczlLZ1pkMHNwQWNvVXJxbHR0UlN4TFhPM0dXMURQRDZVdVFha2FUaVllMHdPV2swNDk2LVFwZnR6TWhteHd6bUM3c2Q1Vld5RzRodDdsVW5WNThWX3I2aUtlWC1B0gFzQVVfeXFMTllnT0ZpeTFhS0xaZkZQWlRWQml2RG1QMlpnSjV4bjF2dlZSZ3h6TWY5em4tUnhQTVFRU0xEYTdCQk53LURoLVdXLWV1OFdGUkkyS0xiVFFSeVljM3FDTGhzcTBZWi01cmZiQjdKR2JnMXJ3TQ?oc=5"
+          }
+        ]
+      },
+      {
+        "tag": "연합뉴스 · 4일 전",
+        "h4": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)",
+        "paras": [
+          "<p><strong class=\"num\">연합뉴스</strong>가 <strong class=\"num\">4일 전</strong> 보도한 'SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)' 소식이다. IT 산업 분야에서 AI 도입과 거버넌스 논의가 겹치며 업계 관심이 모이고 있다.</p>",
           "<p class=\"insight\">AI 관련 보도는 성능 수치만큼 배포 통제·검증 루프·현장 워크플로 적합성이 승패를 가른다.</p>"
         ],
         "src": [
           {
             "t": "원문 보기",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vSld0R0xMelZKNjJEdUtaVU1TeVZWSUZ2a0R6aUQzcENTR3dycHFvdlVodWQzZEZLVDFyMTBXUTh6WGlQT0cwZ0V6NV9JcEM2czBtclZDbDN2S2p0eUNBaWwwZnBRdzZ2WlVGWEQ4NA?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5"
           }
         ]
       }
